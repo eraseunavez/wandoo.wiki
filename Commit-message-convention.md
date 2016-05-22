@@ -10,8 +10,8 @@ rebase와 같은 도구를 사용하면 혼란을 줄 수 있기 때문이다.
 - 블릿(bullet)으로 하이픈(-)이나 별표(*)를 사용하고, 한 칸의 공간을 띄고 각 항목 사이 빈 행을 넣는
   방식이 일반적이나 다양한 관례가 있음.
 
-<example>
-crawler example add
+example
+basic crawler add
 
 - basic crawler for http://www.naver.com
 
