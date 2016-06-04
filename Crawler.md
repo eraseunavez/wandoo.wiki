@@ -5,7 +5,7 @@
   pip install beautifulsoup4
 ## 3. lxml parser             
   pip install lxml
-
-sudo apt-get install libffi-dev
-sudo apt-get install libssl-dev
-sudo apt-get install python-dev
+## 4. libffi-dev
+  apt-get install libffi-dev
+## 5. libssl-dev
+  apt-get install libssl-dev
