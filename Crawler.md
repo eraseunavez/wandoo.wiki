@@ -3,5 +3,9 @@
   pip install requests
 ## 2. BeautifulSoup           -- 삭제 예정
   pip install beautifulsoup4
-## 3. lxml parser             -- 삭제 예정
+## 3. lxml parser             
   pip install lxml
+
+sudo apt-get install libffi-dev
+sudo apt-get install libssl-dev
+sudo apt-get install python-dev
