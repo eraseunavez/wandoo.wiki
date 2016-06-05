@@ -9,3 +9,7 @@
   apt-get install libffi-dev
 ## 5. libssl-dev
   apt-get install libssl-dev
+## 6. scrapy
+  pip install scrapy
+## 7. psycopg2
+  apt-get install python-psycopg2
